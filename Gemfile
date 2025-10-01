@@ -65,3 +65,12 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+# Gemfile
+
+group :production do
+  gem 'pg', '1.6.0.rc1'   # per professor’s note
+end
+
+group :development, :test do
+  gem 'sqlite3', '>= 1.4'
+end
